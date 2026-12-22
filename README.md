@@ -56,12 +56,11 @@ Customer churn directly hurts revenue, and keeping an existing customer is usual
 
 ```
 ├── README.md
-├── churn_dashboard.pbix      # Power BI file
+├── Databel.pbix     
 ├── data/
-│   └── churn_data.csv        # Dataset (or link below)
+│   └── Databel.csv      
 └── images/
-    └── dashboard.png         # Dashboard screenshot
-```
+    └── dashboard.png         
 
 ## How to Use
 
@@ -72,11 +71,13 @@ Customer churn directly hurts revenue, and keeping an existing customer is usual
 
 ## Dataset
 
-- **Source:** [add dataset name / link here]
+- **Source:** [Databel.csv]
 - **Records:** 6,687 customers
 - **Fields include:** customer demographics, contract type, monthly charges, customer service calls, churn status, churn category, and churn reason.
 
 ## Author
 
-**Ahmed**
-[LinkedIn](#) | [Email](#)
+Ahmed Samir
+www.linkedin.com/in/ahmed-samir-190155238 | a.samir11697@gmail.com
+
+
