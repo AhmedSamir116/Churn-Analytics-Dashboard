@@ -72,7 +72,7 @@ Customer churn directly hurts revenue, and keeping an existing customer is usual
 
 ## Dataset
 
-- **Source:** [Databel.csv]
+- **Source:** Databel telecom dataset
 - **Records:** 6,687 customers
 - **Fields include:** customer demographics, contract type, monthly charges, customer service calls, churn status, churn category, and churn reason.
 
