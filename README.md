@@ -1,2 +1,2 @@
 # Churn-Analytics-Dashboard
-An interactive Power BI dashboard that analyzes telecom customer churn: who is leaving, why they leave, and where retention efforts should focus.  Dashboard Preview
+Interactive Power BI dashboard analyzing telecom customer churn: churn rate, reasons, categories, age, and revenue impact.
