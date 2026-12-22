@@ -2,8 +2,8 @@
 
 An interactive Power BI dashboard that analyzes telecom customer churn: who is leaving, why they leave, and where retention efforts should focus.
 
-![Dashboard Preview](<img width="907" height="513" alt="Dashboard" src="https://github.com/user-attachments/assets/3432d638-d2c8-49ce-a4a3-4dd004755b12" />
-)
+<img width="907" height="513" alt="Dashboard png" src="https://github.com/user-attachments/assets/7e50a5ab-52f3-45cc-8b34-e423be2d4205" />
+
 
 ## Project Overview
 
@@ -79,6 +79,6 @@ Customer churn directly hurts revenue, and keeping an existing customer is usual
 ## Author
 
 Ahmed Samir
-www.linkedin.com/in/ahmed-samir-190155238 | a.samir11697@gmail.com
+[LinkedIn](https://www.linkedin.com/in/ahmed-samir-190155238) | a.samir11697@gmail.com 
 
 
